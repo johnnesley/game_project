@@ -1,12 +1,12 @@
 import random
 import pygame
 from asteroid import Asteroid
-from constants import (ASTEROID_KINDS, ASTEROID_MAX_RADIUS, ASTEROID_MIN_RADIUS
+from constants import (ASTEROID_KINDS, ASTEROID_MAX_RADIUS, ASTEROID_MIN_RADIUS,
                        ASTEROID_SPAWN_RATE_SECONDS, SCREEN_HEIGHT, SCREEN_WIDTH)
 
 class AsteroidField(pygame.sprite.Sprite):
 
-edges = [
+    edges = [
         [
             pygame.Vector2(1, 0),
             lambda y: pygame.Vector2(-ASTEROID_MAX_RADIUS, y * SCREEN_HEIGHT),
